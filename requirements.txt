@@ -1,0 +1,10 @@
+# Week 1 dependencies
+numpy>=1.26.0
+pygame>=2.5.0
+pytest>=8.0.0
+
+# Planned for Week 2-3 (uncomment when needed)
+# numba>=0.59.0
+# scikit-learn>=1.4.0
+# matplotlib>=3.8.0
+# torch>=2.2.0  # optional: only if extending to MLP evaluation
